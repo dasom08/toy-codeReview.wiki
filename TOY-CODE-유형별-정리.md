@@ -15,7 +15,7 @@
 ## 자료구조
 * 16, 23, 26(stack을 이용한 queue): stack
 * 24, 41: Hash
-* 25: linkedlist
+* 25, 42: linkedlist
 * 27: Heap을 이용한 우선순위큐
 
 
