@@ -23,6 +23,7 @@
 * treeDFSelect
 * robotPaths
 * treeCountLeaves
+* 44
 
 ## BFS
 * 12: treeBFSelect
