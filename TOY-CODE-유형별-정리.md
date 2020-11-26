@@ -20,7 +20,7 @@
 
 
 ## DFS
-* treeDFSelect (12/3)
+* 7 : treeDFSelect (12/3)
 * robotPaths
 * treeCountLeaves
 * 44
@@ -29,7 +29,6 @@
 * 12: treeBFSelect
 
 ## Tree
-*  treeDFSelect
 *  treeBFSelect
 *  treeCountLeaves
 *  treeMap
