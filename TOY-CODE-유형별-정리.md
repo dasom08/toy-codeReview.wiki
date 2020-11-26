@@ -29,7 +29,7 @@
 * 12: treeBFSelect
 
 ## Tree
-*  treeDFSelect
+*  7 : treeDFSelect
 *  treeBFSelect
 *  treeCountLeaves
 *  treeMap
