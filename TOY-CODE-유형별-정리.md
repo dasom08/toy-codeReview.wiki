@@ -16,11 +16,11 @@
 * 16, 23, 26(stack을 이용한 queue): stack
 * 24, 41: Hash
 * 25, 42: linkedlist
-* 27: Heap을 이용한 우선순위큐
+* 27: Heap을 이용한 우선순위큐 (12/3)
 
 
 ## DFS
-* treeDFSelect
+* treeDFSelect (12/3)
 * robotPaths
 * treeCountLeaves
 * 44
@@ -29,7 +29,7 @@
 * 12: treeBFSelect
 
 ## Tree
-*  7 : treeDFSelect
+*  treeDFSelect
 *  treeBFSelect
 *  treeCountLeaves
 *  treeMap
