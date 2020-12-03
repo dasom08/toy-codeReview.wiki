@@ -21,8 +21,8 @@
 
 ## DFS
 * 7 : treeDFSelect (12/3)
-* robotPaths
-* treeCountLeaves
+* 28: robotPaths (12/10 21:00 ?)
+* 29: treeCountLeaves
 * 44
 
 ## BFS
