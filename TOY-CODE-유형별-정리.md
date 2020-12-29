@@ -21,7 +21,7 @@
 
 ## DFS
 * 7 : treeDFSelect (12/3)
-* 28: robotPaths (12/10 21:00 ?)
+* 28: robotPaths (12/10 21:00 ?) => 프로젝트 종료 후 일정 다시 잡기
 * 29: treeCountLeaves
 * 44
 
